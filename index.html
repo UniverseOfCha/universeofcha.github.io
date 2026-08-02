@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universe of Cha — illustration gore &amp; créatures mignonnes</title>
+  <meta name="description" content="Portfolio d'une graphiste : le tendre et l'horrible, mêlés. Book PDF à feuilleter en ligne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#top" class="brand" aria-label="Universe of Cha, retour en haut">
+      <i class="brand__mark deco-pink" data-lucide="heart" aria-hidden="true"></i>
+      <span class="brand__name">Universe&nbsp;<span class="amp">Of</span>&nbsp;Cha</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#book">Le book</a>
+      <a href="#travaux">Travaux</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pdfbtn" href="portfolio.pdf" download><i data-lucide="download" aria-hidden="true"></i>&nbsp;PDF</a>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO : grande photo ===== -->
+    <section class="hero">
+      <img class="hero__img" src="hero.jpg" alt="" />
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__deco" aria-hidden="true">
+        <i class="deco deco-pink d1" data-lucide="heart"></i>
+        <i class="deco deco-red  d2" data-lucide="droplet"></i>
+        <i class="deco deco-pink d3" data-lucide="sparkles"></i>
+        <i class="deco deco-red  d4" data-lucide="flame"></i>
+        <i class="deco deco-pink d5" data-lucide="star"></i>
+      </div>
+      <div class="hero__content">
+        <p class="hero__tag">♡ illustration gore &amp; mignonnes ✦</p>
+        <h1 class="hero__title"><span class="c-pink">Le&nbsp;tendre</span> &amp; <span class="c-red">l'horrible</span></h1>
+        <p class="hero__sub">Graphiste indépendante — Mélangeant le mignon et le gore.</p>
+        <div class="hero__cta">
+          <a href="#book" class="btn btn--solid"><i data-lucide="book-open" aria-hidden="true"></i> Feuilleter le portfolio</a>
+          <a href="#travaux" class="btn btn--ghost">Voir les illustrations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOOK : lecteur PDF intégré ===== -->
+    <section id="book" class="book">
+      <div class="book__head">
+        <p class="eyebrow">À feuilleter</p>
+        <h2 class="section-title">Le book <i class="titledeco deco-red" data-lucide="book-heart" aria-hidden="true"></i></h2>
+        <p class="book__note">Vous pouvez acceder à mon portfolio complet</p>
+      </div>
+
+      <div class="reader" id="reader" data-pdf="portfolio.pdf">
+        <div class="reader__bar">
+          <div class="reader__grp">
+            <button class="ric" id="prev" type="button" aria-label="Page précédente"><i data-lucide="chevron-left"></i></button>
+            <span class="reader__page"><span id="pnum">–</span>&nbsp;/&nbsp;<span id="pcount">–</span></span>
+            <button class="ric" id="next" type="button" aria-label="Page suivante"><i data-lucide="chevron-right"></i></button>
+          </div>
+          <div class="reader__grp">
+            <button class="ric" id="zoomout" type="button" aria-label="Dézoomer"><i data-lucide="zoom-out"></i></button>
+            <button class="ric" id="zoomin" type="button" aria-label="Zoomer"><i data-lucide="zoom-in"></i></button>
+            <a class="ric" href="portfolio.pdf" download aria-label="Télécharger le PDF"><i data-lucide="download"></i></a>
+            <a class="ric" href="portfolio.pdf" target="_blank" rel="noopener" aria-label="Ouvrir dans un nouvel onglet"><i data-lucide="external-link"></i></a>
+          </div>
+        </div>
+        <div class="reader__stage" id="stage">
+          <canvas id="pdfcanvas"></canvas>
+          <div class="reader__loading" id="loading"><i data-lucide="loader" class="spin"></i> chargement du book…</div>
+          <p class="reader__fallback" id="fallback" hidden>Le PDF ne peut pas s'afficher ici. <a href="portfolio.pdf">Ouvrir le PDF</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRAVAUX ===== -->
+    <section id="travaux" class="works">
+      <div class="works__head">
+        <p class="eyebrow">Le catalogue</p>
+        <h2 class="section-title">Le bestiaire <i class="titledeco deco-pink" data-lucide="sparkles" aria-hidden="true"></i></h2>
+        <p class="works__note">Le tendre et l'horrible, mélangés. Remplace chaque icône par ton visuel.</p>
+      </div>
+      <ul class="grid">
+        <li class="card"><div class="card__frame"><i class="card__corner deco-pink" data-lucide="heart"></i><div class="card__slot"><i class="slot-ic" data-lucide="ghost"></i></div></div><div class="card__tag"><span class="card__no">01</span><span class="card__title">Petit fantôme timide</span><span class="card__medium">numérique</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-red" data-lucide="droplet"></i><div class="card__slot"><i class="slot-ic" data-lucide="heart-crack"></i></div></div><div class="card__tag"><span class="card__no">02</span><span class="card__title">Cœur ouvert</span><span class="card__medium">encre &amp; gouache</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-pink" data-lucide="star"></i><div class="card__slot"><i class="slot-ic" data-lucide="candy"></i></div></div><div class="card__tag"><span class="card__no">03</span><span class="card__title">Monstre de poche</span><span class="card__medium">numérique</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-red" data-lucide="flame"></i><div class="card__slot"><i class="slot-ic" data-lucide="eye"></i></div></div><div class="card__tag"><span class="card__no">04</span><span class="card__title">Ça te regarde</span><span class="card__medium">sérigraphie</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-pink" data-lucide="heart"></i><div class="card__slot"><i class="slot-ic" data-lucide="skull"></i></div></div><div class="card__tag"><span class="card__no">05</span><span class="card__title">Crâne câlin</span><span class="card__medium">stickers</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-red" data-lucide="droplet"></i><div class="card__slot"><i class="slot-ic" data-lucide="droplets"></i></div></div><div class="card__tag"><span class="card__no">06</span><span class="card__title">Nature morte (vraiment)</span><span class="card__medium">aquarelle</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-pink" data-lucide="sparkles"></i><div class="card__slot"><i class="slot-ic" data-lucide="cake"></i></div></div><div class="card__tag"><span class="card__no">07</span><span class="card__title">Blob câlin</span><span class="card__medium">peluche</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-red" data-lucide="venetian-mask"></i><div class="card__slot"><i class="slot-ic" data-lucide="venetian-mask"></i></div></div><div class="card__tag"><span class="card__no">08</span><span class="card__title">Autopsie d'un dimanche</span><span class="card__medium">pochette d'album</span></div></li>
+        <li class="card"><div class="card__frame"><i class="card__corner deco-pink" data-lucide="heart"></i><div class="card__slot"><i class="slot-ic" data-lucide="pen-tool"></i></div></div><div class="card__tag"><span class="card__no">09</span><span class="card__title">Portrait au scalpel</span><span class="card__medium">flash tatouage</span></div></li>
+      </ul>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="about">
+      <div class="about__inner">
+        <p class="eyebrow">La personne derrière</p>
+        <h2 class="section-title">À propos <i class="titledeco deco-red" data-lucide="skull" aria-hidden="true"></i></h2>
+        <div class="about__cols">
+          <p class="about__lead">Je fais des illustration qui oscillent entre le tendre et le tranchant. Une créature toute douce couverte de cœurs, et juste à côté quelque chose qu'on n'ose pas trop regarder — j'aime quand on ne sait plus lequel des deux.</p>
+          <div class="about__facts">
+            <div class="fact"><span class="fact__k">Je dessin</span><span class="fact__v">Character design · Illustration · Logos · Charte Graphique</span></div>
+            <div class="fact"><span class="fact__k">Outils</span><span class="fact__v">Tablette graphique · iPad</span></div>
+            <div class="fact"><span class="fact__k">Deux styles au choix</span><span class="fact__v"><span class="pill pill--mignon">♡ Mignon</span><span class="pill pill--gore">Gore ✦</span> ou les deux à la fois</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact">
+      <div class="contact__deco" aria-hidden="true">
+        <i class="deco deco-pink c1" data-lucide="heart"></i>
+        <i class="deco deco-red  c2" data-lucide="flame"></i>
+        <i class="deco deco-pink c3" data-lucide="sparkles"></i>
+      </div>
+      <div class="contact__inner">
+        <p class="eyebrow">Demande de commissions ?</p>
+        <h2 class="contact__title">On saigne quelque chose<br>ensemble&nbsp;?</h2>
+        <p class="contact__sub">Commande, collab, ou juste dire bonjour : c'est par ici.</p>
+        <div class="contact__links">
+          <a class="contact__btn" href="mailto:universe-of-cha@gmail.com"><i data-lucide="mail" aria-hidden="true"></i> universe-of-cha@sgmail.com</a>
+          <a class="contact__btn contact__btn--ghost" href="#" rel="me"><i data-lucide="instagram" aria-hidden="true"></i> Instagram</a>
+          <a class="contact__btn contact__btn--ghost" href="#" rel="me"><i data-lucide="shopping-bag" aria-hidden="true"></i> Boutique</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Universe of Cha</span>
+    <i class="foot__mark deco-red" data-lucide="droplet" aria-hidden="true"></i>
+    <span>Fait main, un peu de travers.</span>
+  </footer>
+
+  <script src="lib/lucide.min.js"></script>
+  <script src="lib/pdfjs/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
